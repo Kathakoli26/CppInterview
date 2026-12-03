@@ -1,0 +1,12 @@
+Sample code and description for
+-Cpp concepts
+-OOPS concepts 
+-Design pattern
+-SOLID principle
+-HLD & LLD for embedded software
+-commonly used library(inotify, dlt, jwt, curl, math, gtest, sqlite etc)
+-Internal implementation of STL 
+-DSA for embedded systems
+-memory management
+-threads, parallelism, concurrency
+-IPC(shared memory, socket, pipe)
